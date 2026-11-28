@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: replace example.com with the production domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/quick-view</loc></url>
+  <url><loc>https://example.com/room</loc></url>
+  <url><loc>https://example.com/about</loc></url>
+  <url><loc>https://example.com/projects</loc></url>
+  <url><loc>https://example.com/experience</loc></url>
+  <url><loc>https://example.com/skills</loc></url>
+  <url><loc>https://example.com/open-source</loc></url>
+  <url><loc>https://example.com/contact</loc></url>
+</urlset>
